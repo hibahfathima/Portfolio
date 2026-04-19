@@ -11,7 +11,7 @@ const Work = () => {
             description: "A fast and responsive business website featuring a clean UI, allowing clients to view services easily.",
             image: work1,
             tech: ["React.js", "Tailwind CSS"],
-            link: "#"
+            link: "https://floraflorrist.netlify.app/"
         },
         {
             title: "Landing Page",

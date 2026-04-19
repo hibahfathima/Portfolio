@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth; /* Unlocks the smooth Navbar clicking */
+  }
+
+  body {
+    background-color: #050505; /* Locks down the ultra-premium dark look */
+    color: #f8fafc; /* slate-50 */
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}

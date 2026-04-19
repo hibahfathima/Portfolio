@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add the final hosted website URL when you decide on a domain name
+Sitemap: https://yourportfolio.com/sitemap.xml
